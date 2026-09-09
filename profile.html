@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吹田 真一 | 麻酔科医・集中治療医</title>
+<meta name="description" content="麻酔科医・集中治療医 吹田真一。国立循環器病研究センターで心臓大血管手術の麻酔管理と重症患者の全身管理に従事。日本麻酔科学会認定 麻酔科専門医、日本周術期経食道心エコー認定（JB-POT）。資格・所属学会・学術活動を含む公式プロフィール。">
+<meta property="og:title" content="吹田 真一 | 麻酔科医・集中治療医">
+<meta property="og:description" content="国立循環器病研究センターで循環器領域の麻酔・集中治療に従事。その経験を、痛みを伴う治療と予防医療へ。">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="portrait.jpg">
+<script>document.documentElement.className+=' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d1117;
+  --navy:#101c2e;
+  --navy-2:#16273d;
+  --gold:#c8a45c;
+  --gold-l:#e3c88b;
+  --paper:#f7f5f1;
+  --paper-2:#ffffff;
+  --text:#1c2430;
+  --muted:#6a7280;
+  --line:rgba(200,164,92,.35);
+  --rule:rgba(28,36,48,.12);
+  --maxw:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  color:var(--text);background:var(--paper);line-height:1.95;
+  font-size:16px;letter-spacing:.02em;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.serif{font-family:"Noto Serif JP","Cormorant Garamond",serif}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(16,28,46,0);backdrop-filter:blur(0);transition:.4s;padding:18px 0}
+.nav.solid{background:rgba(16,28,46,.94);backdrop-filter:blur(12px);padding:12px 0;
+  box-shadow:0 1px 0 rgba(200,164,92,.22)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.nav .brand{font-family:"Noto Serif JP",serif;color:#fff;font-size:15px;letter-spacing:.18em;white-space:nowrap;text-decoration:none}
+.nav .brand small{display:block;font-size:9.5px;letter-spacing:.3em;color:var(--gold-l);font-family:"Cormorant Garamond",serif}
+.nav ul{display:flex;gap:24px;list-style:none}
+.nav ul a{color:rgba(255,255,255,.82);text-decoration:none;font-size:12.5px;letter-spacing:.14em;transition:.25s}
+.nav ul a:hover{color:var(--gold-l)}
+@media(max-width:980px){.nav ul{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;
+  background:
+    radial-gradient(1100px 560px at 78% 18%, rgba(200,164,92,.10), transparent 62%),
+    linear-gradient(165deg,#0b1522 0%,#101c2e 52%,#16273d 100%);
+  overflow:hidden;color:#fff;padding:128px 0 96px}
+.hero:before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:72px 72px;mask-image:radial-gradient(70% 62% at 46% 44%,#000,transparent)}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1fr 340px;gap:64px;align-items:center}
+.hero-grid>*{min-width:0}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-portrait{max-width:230px;order:-1}}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",serif;
+  font-size:12.5px;letter-spacing:.4em;color:var(--gold-l);text-transform:uppercase;margin-bottom:30px}
+.eyebrow:before{content:"";width:44px;height:1px;background:var(--gold);flex:none}
+@media(max-width:620px){
+  .eyebrow{font-size:10px;letter-spacing:.18em;gap:10px;margin-bottom:24px}
+  .eyebrow:before{width:26px}
+}
+.hero .name{margin-bottom:20px}
+.hero .name .jp{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(38px,7vw,66px);
+  font-weight:600;letter-spacing:.16em;line-height:1.2}
+.hero .name .en{display:block;font-family:"Cormorant Garamond",serif;font-size:14px;
+  letter-spacing:.34em;color:var(--gold-l);margin-top:14px}
+.hero .roles{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:32px}
+.hero .roles span{border:1px solid rgba(200,164,92,.45);color:var(--gold-l);
+  padding:6px 15px;border-radius:999px;font-size:12.5px;letter-spacing:.1em}
+.hero p.lead{max-width:560px;color:rgba(255,255,255,.8);font-size:clamp(14.5px,1.6vw,16.5px);font-weight:300}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-block;padding:14px 30px;font-size:13.5px;letter-spacing:.16em;
+  text-decoration:none;transition:.3s;border:1px solid var(--gold)}
+.btn.primary{background:var(--gold);color:#0d1117;font-weight:700}
+.btn.primary:hover{background:var(--gold-l)}
+.btn.ghost{color:var(--gold-l)}
+.btn.ghost:hover{background:rgba(200,164,92,.12)}
+.hero-portrait{position:relative;aspect-ratio:4/5;overflow:hidden}
+.hero-portrait:after{content:"";position:absolute;inset:12px;border:1px solid rgba(200,164,92,.4);z-index:2}
+.hero-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 28%}
+.scrollhint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;
+  font-family:"Cormorant Garamond",serif;font-size:11px;letter-spacing:.3em;color:rgba(255,255,255,.45)}
+.scrollhint:after{content:"";display:block;width:1px;height:44px;background:linear-gradient(var(--gold),transparent);margin:10px auto 0}
+@media(max-width:900px){.scrollhint{display:none}}
+
+/* ---------- section base ---------- */
+section{padding:clamp(76px,9.5vw,128px) 0}
+.sec-head{margin-bottom:56px}
+.sec-head .num{font-family:"Cormorant Garamond",serif;font-size:13px;letter-spacing:.36em;
+  color:var(--gold);display:block;margin-bottom:12px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(22px,3.2vw,34px);
+  font-weight:600;letter-spacing:.08em;line-height:1.55}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:14.5px;font-weight:300;max-width:660px}
+.dark{background:linear-gradient(165deg,#0b1522,#101c2e 58%,#16273d);color:#fff}
+.dark .sec-head h2{color:#fff}
+.dark .sec-head p{color:rgba(255,255,255,.68)}
+
+/* ---------- stats ---------- */
+.stats{background:var(--navy);color:#fff;padding:0}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats .cell{padding:46px 20px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.stats .cell:last-child{border-right:none}
+.stats .v{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,4.6vw,52px);color:var(--gold-l);line-height:1.1}
+.stats .v small{font-size:.4em;letter-spacing:.08em;margin-left:5px;font-family:"Noto Sans JP",sans-serif}
+.stats .k{font-size:12px;letter-spacing:.13em;color:rgba(255,255,255,.7);margin-top:11px;line-height:1.7}
+@media(max-width:760px){.stats .grid{grid-template-columns:repeat(2,1fr)}
+ .stats .cell:nth-child(2){border-right:none}
+ .stats .cell:nth-child(1),.stats .cell:nth-child(2){border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* ---------- philosophy ---------- */
+.quote{border-left:2px solid var(--gold);padding:20px 0 20px 28px;margin-bottom:40px;
+  font-family:"Noto Serif JP",serif;font-size:clamp(18px,2.4vw,25px);line-height:1.9;
+  color:var(--navy);font-weight:600}
+.prose{max-width:720px}
+.prose p{margin-bottom:20px;color:#39424f;font-weight:300}
+.prose p:last-child{margin-bottom:0}
+
+/* ---------- timeline ---------- */
+.tl{position:relative;margin-left:8px}
+.tl:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;
+  background:linear-gradient(var(--gold),rgba(200,164,92,.12))}
+.tl .item{position:relative;padding:0 0 44px 34px}
+.tl .item:last-child{padding-bottom:0}
+.tl .item:before{content:"";position:absolute;left:-4.5px;top:10px;width:10px;height:10px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(200,164,92,.16)}
+.tl .yr{font-family:"Cormorant Garamond",serif;font-size:14.5px;letter-spacing:.2em;
+  color:var(--gold);margin-bottom:6px;display:block}
+.tl h4{font-family:"Noto Serif JP",serif;font-size:17.5px;font-weight:600;margin-bottom:9px;letter-spacing:.03em;color:#fff}
+.tl p{font-size:14.5px;font-weight:300;color:rgba(255,255,255,.7);max-width:640px}
+
+/* ---------- credentials ---------- */
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+@media(max-width:860px){.cred-grid{grid-template-columns:1fr;gap:52px}}
+.cred-grid h3{font-family:"Noto Serif JP",serif;font-size:17px;font-weight:600;
+  letter-spacing:.1em;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.cred-grid h3 em{font-family:"Cormorant Garamond",serif;font-style:normal;font-size:12px;
+  letter-spacing:.3em;color:var(--gold);display:block;margin-bottom:8px}
+.cred-list{list-style:none}
+.cred-list li{padding:15px 0 15px 26px;border-bottom:1px solid var(--rule);
+  font-size:15px;font-weight:400;position:relative;line-height:1.8}
+.cred-list li:last-child{border-bottom:none}
+.cred-list li:before{content:"";position:absolute;left:0;top:26px;width:11px;height:1px;background:var(--gold)}
+.cred-list li small{display:block;font-size:12.5px;color:var(--muted);font-weight:300;margin-top:3px;letter-spacing:.04em}
+.paper-list li{font-size:14.5px;font-weight:300;color:#39424f}
+
+/* ---------- argument ---------- */
+.arg{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media(max-width:880px){.arg{grid-template-columns:1fr;gap:36px}}
+.arg .block{border-top:1px solid rgba(200,164,92,.3);padding-top:26px}
+.arg .block .ico{font-family:"Cormorant Garamond",serif;font-size:12px;letter-spacing:.3em;
+  color:var(--gold);margin-bottom:14px}
+.arg .block h4{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:600;
+  margin-bottom:14px;line-height:1.7;color:#fff}
+.arg .block p{font-size:14.5px;font-weight:300;color:rgba(255,255,255,.72);margin-bottom:14px}
+.arg .block p:last-child{margin-bottom:0}
+.arg-foot{margin-top:52px;border:1px solid rgba(200,164,92,.32);padding:30px 32px;
+  background:rgba(255,255,255,.03)}
+.arg-foot p{font-size:15px;font-weight:300;color:rgba(255,255,255,.8);line-height:1.95}
+.arg-foot strong{color:var(--gold-l);font-weight:600}
+.arg-foot .links{margin-top:20px;display:flex;gap:14px;flex-wrap:wrap}
+.arg-foot .links a{font-size:12.5px;letter-spacing:.1em;color:var(--gold-l);text-decoration:none;
+  border-bottom:1px solid rgba(200,164,92,.4);padding-bottom:2px}
+.arg-foot .links a:hover{color:#fff;border-color:#fff}
+
+/* ---------- media / book ---------- */
+.mediarow{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:56px}
+@media(max-width:760px){.mediarow{grid-template-columns:1fr}}
+.media-item{border:1px solid rgba(255,255,255,.13);padding:26px 24px;background:rgba(255,255,255,.03)}
+.media-item .tag{display:inline-block;font-size:10.5px;letter-spacing:.2em;color:#0d1117;
+  background:var(--gold);padding:3px 10px;margin-bottom:13px}
+.media-item h4{font-family:"Noto Serif JP",serif;font-size:16.5px;font-weight:600;
+  margin-bottom:10px;line-height:1.65;color:#fff}
+.media-item p{font-size:13.5px;font-weight:300;color:rgba(255,255,255,.64)}
+.media-item img{margin-top:16px;border:1px solid rgba(255,255,255,.1)}
+.book{display:grid;grid-template-columns:200px 1fr;gap:44px;align-items:center}
+@media(max-width:700px){.book{grid-template-columns:1fr;gap:26px}.book .cover{max-width:200px}}
+.book .cover{aspect-ratio:3/4.3;border:1px solid rgba(200,164,92,.38);overflow:hidden}
+.book .cover img{width:100%;height:100%;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.book h3{font-family:"Noto Serif JP",serif;font-size:clamp(18px,2.5vw,25px);
+  line-height:1.7;margin-bottom:16px;color:#fff;font-weight:600}
+.book p{color:rgba(255,255,255,.7);font-weight:300;margin-bottom:12px;font-size:14.5px}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold-l);
+  padding:5px 14px;font-size:12px;letter-spacing:.12em;margin:6px 6px 0 0}
+
+/* ---------- sns ---------- */
+.sns{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:860px){.sns{grid-template-columns:repeat(2,1fr)}}
+.sns a{display:block;padding:26px 22px;text-decoration:none;border:1px solid rgba(200,164,92,.32);
+  transition:.3s;background:rgba(255,255,255,.02)}
+.sns a:hover{background:rgba(200,164,92,.12);transform:translateY(-3px)}
+.sns .p{font-family:"Cormorant Garamond",serif;font-size:12px;letter-spacing:.26em;
+  color:var(--gold-l);margin-bottom:8px}
+.sns .h{font-size:14.5px;color:#fff;letter-spacing:.04em}
+.sns .n{font-size:12px;color:rgba(255,255,255,.52);margin-top:6px}
+
+/* ---------- clinics ---------- */
+.clinics{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media(max-width:900px){.clinics{grid-template-columns:repeat(2,1fr)}}
+.clinic{border:1px solid var(--line);padding:26px 16px;text-align:center;transition:.3s}
+.clinic:hover{background:#fff;box-shadow:0 14px 32px rgba(16,28,46,.08)}
+.clinic .c-n{font-family:"Noto Serif JP",serif;font-size:17.5px;font-weight:600;letter-spacing:.1em}
+.clinic .c-y{font-family:"Cormorant Garamond",serif;font-size:12.5px;letter-spacing:.18em;
+  color:var(--gold);margin-top:8px}
+.side{margin-top:22px;border:1px solid var(--line);background:var(--paper-2);
+  padding:32px 30px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+@media(max-width:760px){.side{flex-direction:column;align-items:flex-start}}
+.side .ico{font-family:"Cormorant Garamond",serif;font-size:12px;letter-spacing:.3em;
+  color:var(--gold);margin-bottom:12px}
+.side h3{font-family:"Noto Serif JP",serif;font-size:clamp(17px,2.2vw,20px);
+  font-weight:600;margin-bottom:10px;letter-spacing:.04em}
+.side p{font-size:14px;font-weight:300;color:var(--muted);max-width:620px}
+.side .btn{white-space:nowrap;flex-shrink:0;border-color:var(--gold);color:var(--navy)}
+.side .btn:hover{background:rgba(200,164,92,.12)}
+
+/* ---------- final / footer ---------- */
+.final{background:linear-gradient(165deg,#0b1522,#16273d);color:#fff;text-align:center}
+.final h2{font-family:"Noto Serif JP",serif;font-size:clamp(21px,3.4vw,34px);line-height:1.75;margin-bottom:24px}
+.final p{color:rgba(255,255,255,.7);max-width:600px;margin:0 auto 36px;font-weight:300}
+footer{background:#0a121d;color:rgba(255,255,255,.5);padding:44px 0;font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:rgba(255,255,255,.62);text-decoration:none}
+footer a:hover{color:var(--gold-l)}
+footer .fname{font-family:"Noto Serif JP",serif;font-size:14px;letter-spacing:.12em;color:rgba(255,255,255,.8)}
+footer .fname small{display:block;font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.05em;margin-top:5px}
+.note{margin-top:24px;font-size:11.5px;color:rgba(255,255,255,.34);line-height:2}
+.note li{list-style:none;padding-left:14px;position:relative}
+.note li:before{content:"※";position:absolute;left:0}
+
+/* ---------- reveal ----------
+   Hidden only when JS is present (html.js), so the page stays fully readable
+   without JS, in Reader mode, and for crawlers. */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">吹田 真一<small>SHINICHI FUKITA, M.D.</small></a>
+    <ul>
+      <li><a href="#philosophy">理念</a></li>
+      <li><a href="#career">経歴</a></li>
+      <li><a href="#credentials">資格・学術</a></li>
+      <li><a href="#anesthesia">麻酔科医の役割</a></li>
+      <li><a href="#media">メディア</a></li>
+      <li><a href="#clinic">クリニック</a></li>
+      <li><a href="index.html">活動の全体像</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Anesthesiologist &amp; Intensivist</div>
+        <div class="name">
+          <span class="jp">吹田 真一</span>
+          <span class="en">SHINICHI FUKITA, M.D.</span>
+        </div>
+        <div class="roles">
+          <span>麻酔科医</span>
+          <span>集中治療医</span>
+          <span>LIGHT CLINIC 総合監修医</span>
+        </div>
+        <p class="lead">
+          国立循環器病研究センターで、心臓大血管手術の麻酔管理と重症患者の全身管理に従事してきました。
+          呼吸と循環という、命の根幹を預かる仕事です。その経験を土台に、いまは痛みを伴う治療と、
+          病気になる前の医療に取り組んでいます。
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#career">経歴を見る</a>
+          <a class="btn ghost" href="#credentials">資格・学術活動</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="portrait.jpg" alt="麻酔科医・集中治療医 吹田真一">
+      </figure>
+    </div>
+  </div>
+  <div class="scrollhint">SCROLL</div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="cell">
+        <div class="v">10<small>年以上</small></div>
+        <div class="k">麻酔科医・集中治療医<br>としての経験</div>
+      </div>
+      <div class="cell">
+        <div class="v">2<small>件</small></div>
+        <div class="k">認定資格<br>麻酔科専門医・JB-POT</div>
+      </div>
+      <div class="cell">
+        <div class="v">3<small>学会</small></div>
+        <div class="k">所属学会</div>
+      </div>
+      <div class="cell">
+        <div class="v">5<small>院</small></div>
+        <div class="k">総合監修医として<br>診療品質を統括</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 PHILOSOPHY ============ -->
+<section id="philosophy">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">01 — PHILOSOPHY</span>
+      <h2>眠っているあいだ、<br>命の根幹を預かるということ。</h2>
+    </div>
+    <div class="rv">
+      <p class="quote">安全は、あとから足すものではなく、<br>最初から設計しておくもの。</p>
+      <div class="prose">
+        <p>
+          麻酔科医の仕事は、患者さんが眠っているあいだ、呼吸と循環を預かることです。
+          国立循環器病研究センターでは、心臓血管外科手術の麻酔管理と集中治療を担当してきました。
+          血圧が数十秒で崩れていく患者さんの傍らで、モニターの数値ひとつに全神経を集中させる日々です。
+        </p>
+        <p>
+          そこで身についたのは、急変してから動くのでは間に合わない、という感覚でした。
+          起こりうることを先に想定し、必要な機器と人と手順をあらかじめ配置しておく。
+          この考え方が、いまの私の医療のすべての土台になっています。
+        </p>
+        <p>
+          一方で、循環器の現場では「もっと早く介入できていれば」と思う症例に、何度も立ち会ってきました。
+          だから今は、病気になる前に介入する医療にも軸足を置いています。
+          手術室で培った全身管理の考え方は、そのまま持ち込めるものでした。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 CAREER ============ -->
+<section id="career" class="dark">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">02 — CAREER</span>
+      <h2>救急・離島医療から、<br>循環器麻酔・集中治療へ。</h2>
+      <p>救急と離島医療で医療の総合力を学び、心臓血管麻酔・集中治療という緊張度の高い領域で専門性を積み重ねてきました。国立循環器病研究センターをはじめとする施設で、麻酔科医・集中治療医として10年以上のキャリアになります。</p>
+    </div>
+    <div class="tl">
+      <div class="item rv">
+        <span class="yr">M.D.</span>
+        <h4>医学部を卒業、医師免許を取得</h4>
+        <p>6年間の医学部課程を修了。命の最前線を志し、救急医療の道からキャリアを始める。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">RESIDENCY</span>
+        <h4>京都随一の救急病院で初期研修 —— 三次救急の最前線</h4>
+        <p>京都で最も救急搬送を受け入れる病院で、2年間三次救急の現場に立つ。事故・急変・発作——「迷っている時間こそが最大のリスクになる」ことを叩き込まれ、重症患者の対応に明け暮れた。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">KIKAIJIMA</span>
+        <h4>喜界島での離島医療</h4>
+        <p>研修期間中、鹿児島・喜界島の医療に従事。専門医も設備も限られた島で「この患者さんを診られるのは自分しかいない」という重さを背負い、医師としての総合力と覚悟を磨く。島の人々と過ごした日々は、いまも医師人生の原点。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">CAREER START</span>
+        <h4>麻酔科医としてのキャリアをスタート</h4>
+        <p>全身麻酔・区域麻酔・硬膜外麻酔から周術期管理まで、手術室の最前線で研鑽を積む。数値と手技だけを頼りに患者さんの命を預かる緊張感が、その後の医療観すべての原点になる。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">NCVC</span>
+        <h4>国立循環器病研究センター 麻酔科・集中治療科</h4>
+        <p>日本の循環器医療の中核施設で、心臓大血管手術の麻酔管理と重症患者の全身管理に従事。経食道心エコー（JB-POT 認定）を用いたモニタリングを担当。呼吸・循環・内分泌・栄養という生理学全般への理解を、現場で積み重ねた。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">INTERNATIONAL</span>
+        <h4>明美ちゃん基金を通じた国際的な小児心臓病支援</h4>
+        <p>先天性心疾患は、適切な時期に適切な手術ができれば救える病気。しかし医療資源の乏しい地域では、その「適切」が届かない。心臓血管麻酔を専門とする医師として海外での医療支援活動に従事し、文化も設備も異なる環境で、限られた条件のなかで最善の安全を組み立てる経験を重ねた。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">2020</span>
+        <h4>日本麻酔科学会 麻酔科専門医を取得</h4>
+        <p>循環器麻酔・集中治療での研鑽を積み重ね、麻酔科専門医の資格を取得。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">2022.01</span>
+        <h4>LIGHT CLINIC 大阪院 開院（梅田）</h4>
+        <p>総合監修医に就任。エビデンスを軸にした医療ダイエットを開始。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">2023</span>
+        <h4>名古屋院 開院／メンズ部門を開設</h4>
+        <p>4月に名古屋院を開院。6月には、麻酔科医のコントロール下で痛みを伴う施術を行うメンズ部門を開設した。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">2024.08 —</span>
+        <h4>新宿院・表参道院・福岡院へ展開</h4>
+        <p>大阪・名古屋・新宿・表参道・福岡の5院体制へ。医師・スタッフの教育と診療品質の標準化を、総合監修医として統括している。慢性疼痛・再生医療を専門とする Beyond The Light Clinic も開業。</p>
+      </div>
+      <div class="item rv">
+        <span class="yr">2026.01</span>
+        <h4>著書『年間1万人が成功する！ 医師が教える、正しいダイエットの見極め方』出版</h4>
+        <p>ゴマブックスより刊行。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 CREDENTIALS ============ -->
+<section id="credentials">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">03 — CREDENTIALS &amp; ACADEMIC WORK</span>
+      <h2>資格・所属学会と、学術活動。</h2>
+    </div>
+    <div class="cred-grid">
+      <div class="rv">
+        <h3><em>Qualifications</em>資格・所属学会</h3>
+        <ul class="cred-list">
+          <li>日本麻酔科学会認定　麻酔科専門医</li>
+          <li>日本周術期経食道心エコー認定（JB-POT）
+            <small>心臓手術中に食道から心臓を観察し、機能をリアルタイムに評価する技術の認定</small></li>
+          <li>日本心臓血管麻酔学会　会員</li>
+          <li>日本肥満学会　会員</li>
+          <li>日本抗加齢医学会　会員</li>
+        </ul>
+      </div>
+      <div class="rv">
+        <h3><em>Academic Work</em>主な学術活動</h3>
+        <ul class="cred-list paper-list">
+          <li>心臓手術における術後長期ICU滞在とFrailtyの関連性に関する研究</li>
+          <li>Mustard手術後患者への補助人工心臓植込術の麻酔経験</li>
+          <li>Maze手術後の心房細動再発と術中輸液量の関係に関する後ろ向き観察研究</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 ANESTHESIA ============ -->
+<section id="anesthesia" class="dark">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">04 — THE ROLE OF AN ANESTHESIOLOGIST</span>
+      <h2>痛みは、我慢の問題ではなく、<br>治療の設定を決める制約です。</h2>
+      <p>「痛くないから快適」という話ではありません。痛みは、その治療をどの出力で、どの範囲まで行えるかの上限を決めてしまいます。</p>
+    </div>
+    <div class="arg">
+      <div class="block rv">
+        <div class="ico">01 — THE CONSTRAINT</div>
+        <h4>痛みを取り除けないと、設定を下げるしかなくなる</h4>
+        <p>
+          肌治療や医療脱毛は、適応に応じた出力で照射して、はじめて狙った変化が期待できるものです。
+          ところが痛みを安全に取り除けなければ、出力を下げるか、痛みを我慢していただくかの二択になります。
+        </p>
+        <p>
+          出力を下げれば、必要な回数と期間は伸びます。しかもそれは、通い終えたあとにしか分かりません。
+          その場では気づかれにくい、という点がこの問題の厄介なところです。
+        </p>
+      </div>
+      <div class="block rv">
+        <div class="ico">02 — THE ANSWER</div>
+        <h4>麻酔を使う施術は、麻酔科医が担当します</h4>
+        <p>
+          痛みを安全に預かれるなら、この制約は外れます。眠っているあいだに、適応に応じた設定で治療を進められる。
+          麻酔科医としての私の役割は、その「安全に」の部分を引き受けることです。
+        </p>
+        <p>
+          対象となるのは、肌治療と脱毛です。麻酔の深さは一律ではなく、施術内容とご本人の状態に応じて、
+          診察のうえで判断します。
+        </p>
+      </div>
+    </div>
+    <div class="arg-foot rv">
+      <p>
+        麻酔は、担当する医師の経験だけで成り立つものではありません。<strong>何十時間におよぶ高度な外科手術にも対応できる設備を備えたうえで</strong>、
+        麻酔器・モニター・急変時の対応体制を整えて、はじめて成り立ちます。手術室で当たり前だったその水準を、
+        そのまま持ち込むこと。それが、私がこの領域でやろうとしていることです。
+      </p>
+      <div class="links">
+        <a href="anesthesia.html">全身麻酔の無痛治療について</a>
+        <a href="hair-removal.html">脱毛の機器について</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 MEDIA ============ -->
+<section id="media" class="dark" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">05 — MEDIA &amp; PUBLICATION</span>
+      <h2>メディア掲載・著書</h2>
+      <p>「医療の情報をより正確に」を活動の柱に据え、書籍とSNSで発信を続けています。</p>
+    </div>
+    <div class="mediarow">
+      <div class="media-item rv">
+        <span class="tag">PRESS</span>
+        <h4>The Wall Street Journal 掲載</h4>
+        <p>予防医療への取り組みが取り上げられました。</p>
+        <img src="wsj-photo.jpg" alt="The Wall Street Journal 掲載紙面">
+      </div>
+      <div class="media-item rv">
+        <span class="tag">BOOK</span>
+        <h4>『年間1万人が成功する！ 医師が教える、正しいダイエットの見極め方』</h4>
+        <p>ゴマブックス／2026年1月20日 発売。巷にあふれる情報を、医師の視点で「何が正しく、何が危険か」に切り分ける一冊です。</p>
+        <div>
+          <span class="badge">Amazon 栄養科学 ランキング 1位</span>
+          <span class="badge">Amazon 医療・医学情報学 ランキング 1位</span>
+        </div>
+      </div>
+    </div>
+    <div class="book rv">
+      <div class="cover"><img src="book-cover.jpg" alt="著書『年間1万人が成功する！ 医師が教える、正しいダイエットの見極め方』の書影"></div>
+      <div>
+        <h3>「無理なく、健康的に、そして確実に。」</h3>
+        <p>
+          日々の身体と、正しく向き合うこと。それが、いちばんの近道だと思っています。
+          臨床で向き合ってきた経験を、再現性のある方法論としてまとめました。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 CHANNELS ============ -->
+<section id="channels" class="dark" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">06 — CHANNELS</span>
+      <h2>発信チャンネル</h2>
+    </div>
+    <div class="sns rv">
+      <a href="https://www.youtube.com/@dr.fukky." target="_blank" rel="noopener">
+        <div class="p">YOUTUBE</div><div class="h">ふっきー先生</div>
+        <div class="n">登録者 約2.5万人／総再生 1,858万回</div>
+      </a>
+      <a href="https://www.instagram.com/dr.fukky/" target="_blank" rel="noopener">
+        <div class="p">INSTAGRAM</div><div class="h">@dr.fukky</div>
+        <div class="n">医療ダイエット専門Dr.</div>
+      </a>
+      <a href="https://www.tiktok.com/@dr.fukky" target="_blank" rel="noopener">
+        <div class="p">TIKTOK</div><div class="h">@dr.fukky</div>
+        <div class="n">ふっきー先生</div>
+      </a>
+      <a href="https://lit.link/drfukky" target="_blank" rel="noopener">
+        <div class="p">LINK IN BIO</div><div class="h">lit.link/drfukky</div>
+        <div class="n">各SNSの一覧</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 CLINIC ============ -->
+<section id="clinic">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">07 — CLINIC</span>
+      <h2>所属クリニック</h2>
+      <p>LIGHT CLINIC 総合監修医として、全院の診療品質の標準化と、医師・スタッフの教育を統括しています。</p>
+    </div>
+    <div class="clinics rv">
+      <div class="clinic"><div class="c-n">大阪院</div><div class="c-y">UMEDA</div></div>
+      <div class="clinic"><div class="c-n">名古屋院</div><div class="c-y">SAKAE</div></div>
+      <div class="clinic"><div class="c-n">新宿院</div><div class="c-y">SHINJUKU</div></div>
+      <div class="clinic"><div class="c-n">表参道院</div><div class="c-y">OMOTESANDO</div></div>
+      <div class="clinic"><div class="c-n">福岡院</div><div class="c-y">TENJIN</div></div>
+    </div>
+    <div class="side rv">
+      <div>
+        <div class="ico">BEYOND THE LIGHT CLINIC</div>
+        <h3>慢性疼痛・再生医療</h3>
+        <p>痛みの根本原因に向き合う再生医療を専門とするクリニック。対症療法にとどまらない改善を目指しています。（大阪・梅田／北新地）</p>
+      </div>
+    </div>
+    <div class="side rv">
+      <div>
+        <div class="ico">MEN'S DIVISION</div>
+        <h3>LIGHT CLINIC メンズ部門</h3>
+        <p>麻酔を使う施術は麻酔科医が担当し、医療脱毛・肌治療を眠っているあいだに行う男性専門部門です。</p>
+      </div>
+      <a class="btn" href="https://shinmedical.net/" target="_blank" rel="noopener">公式サイト</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">安全を先に設計しておけば、<br>できる治療の幅は変わります。</h2>
+    <p class="rv">手術室で当たり前だった水準を、痛みを伴う治療の現場へ。麻酔科医として、そこを引き受けます。</p>
+    <div class="rv">
+      <a class="btn primary" href="index.html">活動の全体像を見る</a>
+      <a class="btn ghost" href="https://light-clinic.co.jp/" target="_blank" rel="noopener">LIGHT CLINIC 公式サイト</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">吹田 真一 / SHINICHI FUKITA, M.D.<small>麻酔科医・集中治療医／LIGHT CLINIC 総合監修医</small></div>
+    <div>
+      <a href="index.html">活動の全体像</a> ・
+      <a href="anesthesia.html">無痛治療</a> ・
+      <a href="hair-removal.html">脱毛</a> ・
+      <a href="https://light-clinic.co.jp/" target="_blank" rel="noopener">LIGHT CLINIC</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="note">
+      <li>本ページは医師個人のプロフィールです。</li>
+      <li>掲載している治療はいずれも自由診療（保険適用外）です。診察のうえ、適応を判断します。</li>
+      <li>効果の感じ方には個人差があります。</li>
+      <li>治療内容・費用・リスク・副作用については、各クリニックの診療案内をご確認ください。</li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){ nav.classList.toggle('solid', window.scrollY>60); };
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=document.querySelectorAll('.rv');
+  if(reduce||!('IntersectionObserver' in window)){
+    items.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  items.forEach(function(el,i){
+    el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';
+    io.observe(el);
+  });
+
+  // Safety net: if the observer never fires (deep link, restored scroll,
+  // print/screenshot), nothing should stay invisible.
+  setTimeout(function(){
+    items.forEach(function(el){ el.classList.add('in'); });
+  },2600);
+})();
+</script>
+</body>
+</html>

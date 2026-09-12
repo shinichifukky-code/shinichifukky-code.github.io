@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>僕の顔を、患者さんは誰も覚えていない</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700&family=Noto+Serif+JP:wght@400;600&display=swap">
+<style>
+  :root {
+    --bg: #F4F6F3;
+    --ink: #1E2B2E;
+    --muted: #5C6F73;
+    --accent: #0F6E5D;
+    --rule: #C9D4CE;
+    --hero-bg: #0D1A20;
+    --hero-bg2: #12242C;
+    --hero-ink: #EDF3EF;
+    --hero-muted: #7E969A;
+    --vital: #45D6A0;
+    --profile-bg: #EAEFEA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0D1A20;
+      --ink: #DDE7E1;
+      --muted: #8AA0A0;
+      --accent: #58C9A0;
+      --rule: #24383D;
+      --hero-bg: #081218;
+      --hero-bg2: #0D1E26;
+      --hero-ink: #EDF3EF;
+      --hero-muted: #7E969A;
+      --vital: #45D6A0;
+      --profile-bg: #10222A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0D1A20;
+    --ink: #DDE7E1;
+    --muted: #8AA0A0;
+    --accent: #58C9A0;
+    --rule: #24383D;
+    --hero-bg: #081218;
+    --hero-bg2: #0D1E26;
+    --hero-ink: #EDF3EF;
+    --hero-muted: #7E969A;
+    --vital: #45D6A0;
+    --profile-bg: #10222A;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 17px;
+    line-height: 2.05;
+    font-feature-settings: "palt";
+  }
+
+  .hero {
+    background: radial-gradient(120% 90% at 50% 0%, var(--hero-bg2) 0%, var(--hero-bg) 70%);
+    color: var(--hero-ink);
+    padding: clamp(4rem, 12vh, 7.5rem) 1.5rem 0;
+    text-align: center;
+  }
+  .hero .author {
+    color: var(--hero-muted);
+    font-size: 0.85rem;
+    letter-spacing: 0.14em;
+    margin: 0 0 2.5rem;
+  }
+  .hero h1 {
+    font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 700;
+    font-size: clamp(1.55rem, 4.6vw, 2.7rem);
+    line-height: 1.75;
+    letter-spacing: 0.06em;
+    margin: 0 auto;
+    max-width: 22em;
+    text-wrap: balance;
+  }
+  .hero .subtitle {
+    color: var(--hero-muted);
+    font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+    letter-spacing: 0.1em;
+    line-height: 2;
+    margin: 2.25rem auto 0;
+    max-width: 34em;
+    text-wrap: balance;
+  }
+  .hero .vital {
+    display: block;
+    width: min(720px, 92%);
+    margin: clamp(2.5rem, 8vh, 4.5rem) auto 0;
+    overflow: visible;
+  }
+  .hero .vital path {
+    fill: none;
+    stroke: var(--vital);
+    stroke-width: 1.6;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    filter: drop-shadow(0 0 6px rgba(69, 214, 160, 0.55));
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero .vital path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: trace 2.8s ease-out 0.4s forwards;
+    }
+  }
+  @keyframes trace {
+    to { stroke-dashoffset: 0; }
+  }
+  .hero .cushion { height: clamp(3rem, 9vh, 5.5rem); }
+
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(3rem, 8vh, 5rem) 1.4rem 2rem;
+  }
+  main > p, section > p {
+    margin: 0 0 1.6em;
+    text-align: justify;
+  }
+
+  .beat {
+    display: block;
+    margin: 3.8rem auto 1.4rem;
+    width: 130px;
+    color: var(--muted);
+  }
+  .beat path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    opacity: 0.75;
+  }
+
+  h2 {
+    font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    text-align: center;
+    text-wrap: balance;
+    margin: 0 0 2.2rem;
+  }
+
+  .key {
+    font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 600;
+    font-size: 1.22rem;
+    line-height: 2;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    text-align: center;
+    text-wrap: balance;
+    margin: 2.4em 0;
+  }
+
+  strong {
+    font-weight: 600;
+    -webkit-text-emphasis: filled sesame var(--accent);
+    text-emphasis: filled sesame var(--accent);
+  }
+
+  .profile {
+    max-width: 40rem;
+    margin: 4.5rem auto 0;
+    padding: 2.2rem 1.6rem 2.4rem;
+    background: var(--profile-bg);
+    border-radius: 4px;
+  }
+  .profile .name {
+    font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    margin: 0 0 1em;
+  }
+  .profile .name span {
+    font-size: 0.82rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin-left: 0.9em;
+    letter-spacing: 0.12em;
+  }
+  .profile p {
+    font-size: 0.92rem;
+    line-height: 2;
+    color: var(--muted);
+    margin: 0;
+    text-align: justify;
+  }
+
+  footer {
+    text-align: center;
+    padding: 3rem 1.5rem 4rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    h2 { font-size: 1.28rem; }
+    .key { font-size: 1.1rem; }
+  }
+</style>
+</head>
+<body style="margin:0">
+
+<div lang="ja">
+
+<header class="hero">
+  <p class="author">麻酔科医　吹田真一</p>
+  <h1>僕の顔を、患者さんは<br>誰も覚えていない。</h1>
+  <p class="subtitle">命の現場にいた麻酔科医が、<br>美容クリニックの院長になった理由</p>
+  <svg class="vital" viewBox="0 0 720 90" role="img" aria-label="心電図の波形">
+    <path pathLength="1" d="M0,58 H176 l8,-4 l7,-24 l8,44 l7,-22 l6,6 H392 l7,-3 l6,-17 l7,31 l6,-15 l5,4 H600 l6,-2 l5,-11 l6,20 l5,-10 l4,3 H720"/>
+  </svg>
+  <div class="cushion"></div>
+</header>
+
+<main>
+  <p>僕は麻酔科医です。</p>
+  <p>正確に言うと、麻酔科医であり集中治療医で、今は「LIGHT CLINIC」という美容クリニックの総合監修医をやっています。</p>
+  <p>こう書くと、「美容クリニックの先生」に見えると思います。実際そうです。</p>
+  <p>でも、僕がここに来るまでの道のりを知っている人は、周りにほとんどいません。今日はそれを、初めてちゃんと言葉にしてみようと思います。少し長くなりますが、付き合ってください。</p>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>僕の顔を、患者さんは誰も覚えていない</h2>
+    <p>麻酔科医というのは、不思議な仕事です。</p>
+    <p>手術を受けた患者さんは、執刀医の名前は覚えています。「あの先生に手術してもらった」と、退院してからも語り続けます。</p>
+    <p>でも、麻酔科医の顔を覚えている患者さんは、ほとんどいません。当たり前です。僕たちが仕事をしている間、患者さんは眠っているんですから。</p>
+    <p>手術中、患者さんの血圧、呼吸、意識、痛み——命そのものを、ずっと管理し続けているのは麻酔科医です。何かが起きたとき、一番最初に気づいて、一番最初に動かないといけないのも麻酔科医です。</p>
+    <p>誰にも覚えてもらえない。感謝されることも少ない。それでも、目の前の命を静かに守り続ける。</p>
+    <p>僕はこの仕事に、誇りを持っています。そして、この「誰も見ていないところで安全を守る」という感覚こそが、今の僕のすべての原点になっています。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>誰よりも、救急車を診たかった</h2>
+    <p>医学部を卒業して、京都の救急病院で研修医になりました。京都で一番、救急車を受け入れている病院です。</p>
+    <p>研修先を選ぶとき、僕が考えていたことは、ひとつだけでした。</p>
+    <p class="key">「救急車が一番来る病院に行きたい」</p>
+    <p>誰よりも多くの救急を診たい。それだけで選びました。かっこよく言えば「現場で鍛えられたかった」ですが、正直に言えば、ドラマで観た救急医療の医者に憧れていたんだと思います。医者になったからには、命の最前線に立ちたかった。</p>
+    <p>配属されたのは三次救急——命に関わる、最重症の患者さんが運ばれてくる現場です。そこは、憧れなんて一瞬で吹き飛ぶ場所でした。</p>
+    <p>50メートル上から落ちてきた鉄球の直撃を受けて、全身の骨が砕けた人。トラックに下半身を轢かれて、大量出血している人。</p>
+    <p>そういうとき、何よりも先に守らないといけないのは、脳です。脳が死んでしまったら、人間は終わりだから。</p>
+    <p>だから、胸を開く。大動脈を遮断して、下半身へ流れ出ていく血液を止める。心臓をマッサージしながら、一滴でも多くの血液を、頭に送り続ける。</p>
+    <p>体のどこを助けて、どこを後回しにするか。その選択を、一秒単位でし続けなければいけない現場でした。</p>
+    <p>そこで僕が骨の髄まで叩き込まれたのは、こういうことでした。</p>
+    <p class="key">「迷っている時間こそが、一番のリスクだ」</p>
+    <p>判断を先延ばしにすること自体が、命を危険にさらす。100点の判断を10分後にするより、80点の判断を今する。この感覚は、医者になって最初の数年で、体に刻み込まれました。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>島に、頼れる医者はほとんどいない</h2>
+    <p>医者になって間もないころ、僕は離島医療の現場に立ちました。</p>
+    <p>島には、自分以外に頼れる医者がほとんどいません。朝から何十人もの外来を診て、外来が終われば入院患者さんを診る。それが終わっても、救急が来る。夜中に緊急の呼び出しが鳴る。島にいた期間は、正直、いつ寝ていたのか思い出せないくらい、ずっと働いていました。</p>
+    <p>それでも、島の人たちは本当に温かくて、よそから来た若い医者を、家族のように受け入れてくれました。</p>
+    <p>そして僕は、この島で初めて、ある現実に直面します。</p>
+    <p class="key">島の人たちは、「最善の医療」を<br>求めていなかったんです。</p>
+    <p>たとえば、80歳、90歳のおじいちゃんが重い病気になったとします。島の外の大きな病院に搬送すれば、1％くらいの確率で、助かるかもしれない。医学的に見れば、それが「最善」です。</p>
+    <p>でも、その選択肢は、本人の頭の中にまったくないんです。</p>
+    <p>島で生まれて、島で生きてきた。だから最期も、この島で迎えたい。家族と、海と、住み慣れた家のそばで終えたい。それが、その人の望みでした。</p>
+    <p>医学的な正解と、その人が望む人生は、違うことがある。</p>
+    <p>僕はこの島で初めて、「人の命」というものに、正面から向き合いました。医療は、生存率の数字のためにあるんじゃない。<strong>その人の人生のためにある。</strong>この経験は、今でも僕の医療の根っこにあります。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>なぜ、麻酔科を選んだのか</h2>
+    <p>救急の現場で、ずっと引っかかっていたことがありました。</p>
+    <p>救急外来で命をつないだ患者さんは、そのまま手術室へ運ばれていきます。でも、僕たちが診られるのは、多くの場合そこまでです。</p>
+    <p>あの人は、あの後どうなったんだろう。手術は乗り越えられたのか。ちゃんと目を覚ませたのか。無事に、家に帰れたのか。</p>
+    <p>僕は、そこまで診たかったんです。</p>
+    <p>救急の現場で命をつなぎ、手術室では麻酔で命を守り、術後は集中治療で回復まで見届ける。ひとりの患者さんの治療を、最初から最後まで、自分の手で管理したい。</p>
+    <p>それが、僕が麻酔科医・集中治療医になった理由です。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>最後の砦——日本一の、心臓の現場へ</h2>
+    <p>その後、国立循環器病研究センター——通称「国循」に移りました。</p>
+    <p>日本で一番、心臓血管の患者さんが集まる場所です。全国から、他の病院では手に負えない症例が運ばれてくる。日本の循環器医療の、文字通り「最後の砦」です。</p>
+    <p>ここでの日々は、今思い出しても、息が詰まるようなものでした。</p>
+    <p>生まれたばかりの、体重3キロの新生児の心臓手術。小さな小さな、まだこの世界に来たばかりの心臓です。その麻酔を、10時間、ときには20時間、管理し続ける。ほんのわずかな変化が、そのままこの子の一生を左右する。</p>
+    <p>大動脈瘤が破裂して、血が噴き出し、まさに心臓が止まりかけている患者さんが運ばれてくる。一分一秒を争う中で、麻酔をかけ、命をつなぐ。</p>
+    <p>心臓移植。先天性の心疾患を抱えて生まれてきた子どもたち。</p>
+    <p>モニターに並ぶ数字のひとつひとつの裏に、その人の人生があり、手術室の外で待つ家族がいる。</p>
+    <p>この現場で僕が学んだ、一番大きなことはこれです。</p>
+    <p class="key">「安全は、後から気をつけるものじゃない。<br>最初から設計しておくものだ」</p>
+    <p>20時間の手術を無事に終えられるかどうかは、手術中の頑張りだけでは決まりません。始まる前に、起こりうるすべての事態を想定し、すべての穴を塞いでおけたかどうかで決まる。準備の段階で、勝負はほとんど決まっているんです。</p>
+    <p>この現場で経験を積み、2020年、麻酔科専門医を取得しました。国循の手術室で過ごした日々が、僕の医療観の背骨を作りました。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>ミャンマーで見た、「生まれた場所」で決まる命</h2>
+    <p>もうひとつ、忘れられない経験があります。</p>
+    <p>産経新聞の「明美ちゃん基金」——先天性の心臓病を抱えた子どもたちの手術を、募金で支援する取り組みです。その企画で、僕はミャンマーに渡りました。現地の、心臓病の子どもたちの手術を支援するためです。</p>
+    <p>日本で生まれていれば、当たり前に受けられる手術があります。国循で、僕たちが毎日やっていたような手術です。</p>
+    <p>でも、生まれた国が違うだけで、その手術が受けられない子どもたちがいる。設備が足りない。人手が足りない。薬も足りない。同じ病気、同じ小さな心臓なのに、生まれた場所で運命が分かれてしまう。</p>
+    <p>その現実を、この目で見ました。</p>
+    <p>そして、そんな環境でも、安全は作らないといけないんです。潤沢な設備があるから安全なんじゃない。限られた条件の中で、知恵と設計で安全を組み立てる。「安全とは、環境に与えられるものではなく、自分で構築するものだ」——この確信は、ミャンマーで固まりました。</p>
+    <p>救急で学んだ判断のスピード。島で学んだ「医療は人生のためにある」という視点。国循で学んだ安全の設計。ミャンマーで学んだ、ゼロから安全を作る力。</p>
+    <p>振り返れば、全部が今につながっています。でも当時の僕は、まさか自分が美容医療の世界に行くとは、夢にも思っていませんでした。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>後悔——「もっと早く、この人に会えていたら」</h2>
+    <p>転機は、国循での日々の中にありました。</p>
+    <p>先天性の心臓病の子どもたちは、病気を選べませんでした。生まれつきのものだからです。だからこそ僕たちは、全力で手術に挑みました。</p>
+    <p>でも、大人の患者さんはどうだったか。</p>
+    <p>心臓血管の病気で運ばれてくる大人の患者さんの多くが、肥満というリスク因子を抱えていました。高血圧、糖尿病、動脈硬化——心臓や血管を蝕む病気の背景には、かなりの確率で、長年の体重の問題がありました。</p>
+    <p>つまり、<strong>防げたかもしれない病気</strong>だったんです。</p>
+    <p>目の前で命に関わる治療をしながら、僕はずっと思っていました。</p>
+    <p class="key">「この人が病気になる、ずっと前に。<br>誰かが介入できていたら」</p>
+    <p>10年前、20年前に、体重の問題に本気で向き合う医療があったなら、この人は今、手術台の上にいなかったかもしれない。</p>
+    <p>病気になってから治すのが、これまでの医療でした。僕もその最前線にいました。でも、本当に人を救うなら——病気になる前に介入する医療が、絶対に必要なんじゃないか。</p>
+    <p>命の下流で戦い続けてきた僕が、上流を見た瞬間でした。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>美容医療の麻酔は、誰がかけているのか</h2>
+    <p>そうして僕は、命の現場を離れる決断をしました。</p>
+    <p>2022年1月、LIGHT CLINICを開院。最初は、予防医療としての「医療ダイエット」のクリニックとしてのスタートでした。病気になってから治すのではなく、病気になる前に、体重の問題と本気で向き合う。国循で抱え続けた後悔への、僕なりの答えです。</p>
+    <p>そして、美容医療という業界に実際に足を踏み入れてみて——正直、驚きました。</p>
+    <p>この業界では、「痛みを我慢して受ける施術」が当たり前になっていました。効果の高い施術ほど痛い。だから患者さんは、歯を食いしばって耐える。それが普通だと、患者さん自身が思い込まされている。</p>
+    <p>麻酔を使っているクリニックでも、麻酔をかけているのは麻酔科医ではなく、美容外科医自身であることがほとんどでした。専門外の麻酔管理で、実際、トラブルは少なくありませんでした。</p>
+    <p>麻酔科医がこの業界にいるのは、全体の1％にも満たないと言われています。</p>
+    <p>僕は、命の現場で数え切れない修羅場をくぐってきた麻酔科医です。その僕が、設備を適切に完備した環境で、麻酔科医として麻酔を管理する。そうすれば——</p>
+    <p class="key">「痛くて効果の高い施術」を、<br>眠っている間に、安全に受けられる。</p>
+    <p>麻酔を適切に使えば、痛みを我慢させることなく、必要な出力で施術ができる。つまり、効果と安全は、トレードオフじゃない。両立できるんです。</p>
+    <p>正直に言えば、葛藤もありました。保険診療の、命の現場から麻酔科医が減れば、困る人がいる。それは誰よりもわかっているつもりです。</p>
+    <p>でも、美容医療を求める人の波は、もう止められません。本当に多くの人が、この医療を受ける時代になっている。だったら、この業界にこそ、麻酔科医が必要なはずです。</p>
+    <p>そして今、それをやっている麻酔科医は——僕ら以外に、ほとんどいない。</p>
+    <p>だったら、自分がやるしかない。</p>
+    <p>それが今、僕がこの業界に立っている理由です。</p>
+  </section>
+
+  <section>
+    <svg class="beat" viewBox="0 0 130 26" aria-hidden="true"><path d="M0,15 H46 l6,-3 l5,-9 l6,16 l5,-8 l4,4 H130"/></svg>
+    <h2>目指している世界</h2>
+    <p>僕がゴールにしていることは、はっきりしています。</p>
+    <p class="key">「痛みを我慢して美容医療を受ける時代を、<br>終わらせること」です。</p>
+    <p>そしてもうひとつ、どうしても伝えたいことがあります。</p>
+    <p>あまり知られていませんが、美容医療の現場では、麻酔のトラブルで健康な人の命が失われる事故が、実際に起きています。</p>
+    <p>考えてみてください。病気を治すためですらない。「きれいになりたい」という前向きな願いで受けた施術で、昨日まで元気だった人が、命を落とす。こんな理不尽なことが、あっていいはずがないんです。</p>
+    <p>安全な麻酔を届けるためには、麻酔科医が、もう少しこの業界に来る必要があります。もちろん、命を扱う保険診療の現場から麻酔科医が減りすぎても困る。それはわかっています。それでも、これだけ多くの人が美容医療を受ける時代に、麻酔科医がほとんどいないままで、いいはずがない。</p>
+    <p>この記事が、そのことを考えるきっかけに、少しでもなってくれたら嬉しいです。</p>
+    <p>島のおじいちゃんが教えてくれたように、医療は、その人の人生のためにあります。「きれいになりたい」「変わりたい」という願いも、その人の人生そのものです。その願いを、痛みの我慢や、ましてや命のリスクと引き換えにさせてはいけない。</p>
+    <p>僕は、命の一番際どいところに、ずっと立ち会ってきました。3キロの新生児の心臓から、止まりかけた心臓まで。誰にも顔を覚えてもらえない場所で、静かに安全を守り続けてきました。</p>
+    <p>その僕が、今度は、眠っているあなたの隣に立ちます。</p>
+    <p>美容医療を、「我慢と引き換え」の世界から、「眠っている間に、設計された安全の上で、確かな効果を受け取れる」世界へ。それが、麻酔科医としてこの業界に来た、僕の役目です。</p>
+    <p>長くなりましたが、これが僕のこれまでと、これからです。</p>
+    <p>読んでくれて、ありがとうございました。</p>
+  </section>
+
+  <aside class="profile">
+    <p class="name">吹田真一<span>ふきた しんいち</span></p>
+    <p>麻酔科医・集中治療医。LIGHT CLINIC 総合監修医。医学部卒業後、京都の救急病院で研修。離島医療に従事したのち、国立循環器病研究センターで新生児から心臓移植まで心臓血管麻酔に携わる。産経新聞「明美ちゃん基金」の企画によるミャンマーでの心臓手術支援に参加。2020年、麻酔科専門医を取得。2022年1月、LIGHT CLINICを開院。</p>
+  </aside>
+</main>
+
+<footer>麻酔科医の手記</footer>
+
+</div>
+</body>
+</html>

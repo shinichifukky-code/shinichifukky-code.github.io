@@ -1,6 +1,6 @@
 # shinichifukky-code.github.io
 
-麻酔科医・吹田真一（LIGHT CLINIC 総合監修医／YouTube「ふっきー先生」）の個人サイト。GitHub Pages でホストされる、ビルド不要の静的HTMLサイト。
+麻酔科医・吹田真一（LIGHT CLINIC 院長／YouTube「ふっきー先生」）の個人サイト。GitHub Pages でホストされる、ビルド不要の静的HTMLサイト。
 
 ## 技術スタック
 
